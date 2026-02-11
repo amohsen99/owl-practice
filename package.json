@@ -1,0 +1,25 @@
+{
+  "name": "owl-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amohsen99/owl-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/amohsen99/owl-practice/issues"
+  },
+  "homepage": "https://github.com/amohsen99/owl-practice#readme",
+  "devDependencies": {
+    "@odoo/owl": "^2.8.2",
+    "vite": "^7.3.1"
+  }
+}

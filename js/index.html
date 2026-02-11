@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Tutorial Demo</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #f0f2f5;
+        color: #333;
+        padding: 2rem;
+      }
+      .card {
+        background: white;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        max-width: 600px;
+        margin: auto;
+      }
+      h1 {
+        color: #2563eb;
+      }
+      button {
+        background: #2563eb;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #1d4ed8;
+      }
+      .output {
+        margin-top: 20px;
+        font-weight: bold;
+        border-left: 4px solid #2563eb;
+        padding-left: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1 id="main-title">JavaScript Practice</h1>
+      <p>Open your browser console (F12) to see data type demos.</p>
+      <button id="demo-btn">Click for DOM Demo</button>
+      <div id="demo-output" class="output"></div>
+    </div>
+
+    <!-- 1. Internal JS Demo -->
+    <script>
+      console.log("Hello from Internal Script!");
+    </script>
+
+    <!-- 2. External JS Demos -->
+    <script src="basics.js"></script>
+    <script src="dom_demo.js"></script>
+  </body>
+</html>
